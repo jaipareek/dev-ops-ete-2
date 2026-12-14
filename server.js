@@ -7,7 +7,7 @@ const PORT = 3001;
 app.use(express.json());
 
 app.get("/", (req, res) => {
-    res.send("Node.js application is running successfully!");
+    res.send("Welcome to DevOps ETE 2 - Updated Homepage!!");
 });
 
 app.get("/health", (req, res) => {
